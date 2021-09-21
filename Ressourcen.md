@@ -7,3 +7,6 @@
 
 * Prozessor-Modes: Seite **17**
 * Core-Register : Seite **18**
+
+# Linker Skripts
+[LinkerDoc](https://sourceware.org/binutils/docs/ld/Scripts.html)
