@@ -14,3 +14,6 @@
 
 # Linker Skripts
 [LinkerDoc](https://sourceware.org/binutils/docs/ld/Scripts.html)
+
+# GDB
+[GDB Commands in a nutshell](http://www.yolinux.com/TUTORIALS/GDB-Commands.html)
